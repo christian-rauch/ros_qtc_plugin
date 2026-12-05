@@ -163,7 +163,6 @@ jobs:
         with:
           repo-name: qtc-ros
           allow-unsigned: true
-          architectures: "amd64 arm64"
 
       - uses: actions/upload-pages-artifact@v5
         with:
